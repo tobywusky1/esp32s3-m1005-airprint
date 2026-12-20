@@ -1,0 +1,11 @@
+.pio/
+.vscode/
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+*.bin
+!release/*.bin
+*.elf
+*.map

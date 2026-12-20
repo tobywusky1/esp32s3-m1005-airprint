@@ -1,0 +1,26 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "app_config.c"
+        "status_led.c"
+        "wifi_mgr.c"
+        "usb_m1005.c"
+        "print_pipeline.c"
+        "raw9100.c"
+        "ipp_server.c"
+        "web_ui.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        m1005_core
+        nvs_flash
+        esp_wifi
+        esp_netif
+        esp_event
+        esp_http_server
+        esp_timer
+        app_update
+        usb
+        driver
+        pthread
+        espressif__mdns
+)
